@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>PetCare+</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+   
+</head>
+<body>
+    <div class="conteiner">
+
+    <div class="card">
+
+    <div class="topo">
+        <h1>Petcare+</h1>
+        <button onclick="abrirModalAdicinar()">Adicionar Pet</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Pet</th>
+                <th>tipo</th>
+                <th>Dono</th>
+                <th>Contato</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaPets"></tbody>
+    </table>
+</div>
+</div>
+<div class="modal" id="modalAdicionar">
+    <div class="modal-content">
+    <h2>Adicionar Pet</h2>
+
+    <label>Nome</label>
+    <input id="petAdd">
+
+   <label>Tipo</label>
+    <input id="tipoAdd">
+
+    <label>Dono</label>
+    <input id="donoAdd">
+
+    <label>Contato</label>
+    <input id="contatoAdd">
+
+    <div class="modal-buttons">
+    <button onclick="fecharModal('modalAdicionar')">Cancelar</button>
+            <button onclick="criar()">Salvar</button>   
+        </div> 
+    </div>
+
+</div>
+
+<div class="modal" id="modalEditar">
+    <div class="modal-content">
+
+    <h2>Editar Pet</h2>
+    <input id="idEdit" hidden>
+
+    <label>Nome</label>
+    <input id="petEdit">
+
+   <label>Tipo</label>
+    <input id="tipoEdit">
+
+    <label>Dono</label>
+    <input id="donoEdit">
+
+    <label>Contato</label>
+    <input id="contatoEdit">
+
+    <div class="modal-buttons">
+        <button onclick="fecharModal('modalEditar')">Cancelar</button>
+        <button onclick="atualizar()">Atualizar</button>
+    </div>
+</div>
+
+</div>
+
+
+
+
+    <script src='script.js'></script>
+</body>
+</html>
